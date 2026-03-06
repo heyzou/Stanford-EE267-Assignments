@@ -1,26 +1,31 @@
-# EE267 Homework
-This is a repository for the starter code of homework for [EE267 (Spring 2025, Stanford University)](https://stanford.edu/class/ee267/). We are going to release the starter code of each homework weekly here.
+# EE267: Virtual Reality - Course Assignments
 
-# Tutorial of Git and GitHub
-If it is your first time to use Git, please go through one of the tutorials of Git to understand basic functionalities. If you know how to `clone`, `commit` and `pull`, you can skip it. The GitHub's official basic tutorial is available [here](https://guides.github.com/activities/hello-world/).
+This repository contains my implementations for the **Stanford EE267: Virtual Reality** course assignments. The focus of this project is on the fundamental mathematics and graphics programming required to build a VR engine from scratch.
 
-# How to start homework (Homework 1)
-You can either use CUI or GUI to clone this repository. However, *Please do not **Download ZIP** this repositoy!* If you prefer the GUI way, you can use [GitHub desktop](https://desktop.github.com/) to clone this repository.
+## 🚀 Key Features Implemented
+* **Transformation Matrices**: Hand-coded 4x4 model, view, and projection matrices for 3D object manipulation.
+* **Interactive Control**: Real-time model transformation (translation and rotation) using mouse events and modifier keys.
+* **Stereo Rendering**: (今後実装する場合) Implementation of side-by-side stereo rendering for VR headsets.
+* **Vertex Shaders**: Custom GLSL shaders for coordinate transformations.
 
-If you prefer the CUI way, you can clone this repository to your local machine through your terminal by
-```shell
-git clone https://github.com/computational-imaging/EE267-Spring2025
-```
-Then, you are good to go! Enjoy the homework! The submission procedure is described in the homework document.
+## 🛠 Tech Stack
+* **Language**: JavaScript (ES6+)
+* **Library**: [Three.js](https://threejs.org/) (Used for rendering context and matrix math utilities)
+* **Tools**: WebGL, HTML5, CSS3
 
-# How to get the following homework (Homework 2~)
-Now, you should have this repository in your local machine. Before pulling the new homework, you need to make a commit of your change in your local repository.
-For example, you can execute
-```shell
-git add --all
-git commit -m "Your message. (eg. Homework 1 is done.)"
-```
-Then, execute
-```shell
-git pull origin master
-```
+## 📖 What I Learned
+Through these assignments, I gained a deep understanding of:
+1. **The Graphics Pipeline**: How vertices are transformed from object space to screen space.
+2. **Matrix Mathematics**: The importance of multiplication order (e.g., $Translation \times Rotation$ vs $Rotation \times Translation$).
+3. **User Interaction in 3D**: Mapping 2D mouse movements to 3D spatial transformations.
+
+## 🎮 How to Run
+1. Clone this repository.
+2. Open `render.html` in a web browser (using a local server like VS Code Live Server is recommended).
+3. **Controls**:
+   - `Shift` + **Drag**: Translate in XY plane.
+   - `Ctrl` (or `Cmd`) + **Drag**: Translate along Z-axis (In/Out).
+   - **Drag (no keys)**: Rotate the model.
+
+---
+*Note: This project is part of my graduate studies in VR/AR/XR research.*

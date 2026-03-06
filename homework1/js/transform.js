@@ -46,9 +46,11 @@ var MVPmat = function ( dispParams ) {
 	function computeModelTransform( state ) {
 
 		/* TODO (2.1.1.3) Matrix Update / (2.1.2) Model Rotation  */
-
-		return new THREE.Matrix4();
-
+		// updateModelParams などの関数内での記述例
+		return new THREE.Matrix4().makeTranslation(
+    		state.modelTranslation.x,
+    		state.modelTranslation.y,
+    		state.modelTranslation.z);
 	}
 
 	// A function to compute a view matrix based on the current state
